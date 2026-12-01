@@ -5335,11 +5335,11 @@
             "team": "Kashiwa Reysol vs Cong An Ha Noi",
             "date": "2026-12-01",
             "time": "10:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "5 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7476.png",
             "teamB_logo": "",
-            "clock": "",
+            "clock": "FT",
             "venue": "Sankyo Frontier Kashiwa Stadium"
         },
         {
@@ -5350,11 +5350,11 @@
             "team": "Pohang Steelers vs Shanghai Port FC",
             "date": "2026-12-01",
             "time": "10:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9693.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15515.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Steelyard Stadium"
         },
         {
@@ -5365,11 +5365,11 @@
             "team": "Vissel Kobe vs Newcastle Jets",
             "date": "2026-12-01",
             "time": "10:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7477.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Kobe Wing Stadium"
         },
         {
@@ -5380,11 +5380,11 @@
             "team": "Beijing Guoan vs Ratchaburi FC",
             "date": "2026-12-01",
             "time": "12:15",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2052.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17760.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Workers' Stadium"
         },
         {
@@ -5395,11 +5395,11 @@
             "team": "Buriram United vs Kyoto Sanga",
             "date": "2026-12-01",
             "time": "12:15",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7138.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21361.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Chang Arena"
         },
         {
@@ -5410,11 +5410,11 @@
             "team": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC",
             "date": "2026-12-01",
             "time": "12:15",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17689.png",
             "teamB_logo": "",
-            "clock": "",
+            "clock": "FT",
             "venue": "Sultan Ibrahim Stadium"
         },
         {
