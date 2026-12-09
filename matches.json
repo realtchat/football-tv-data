@@ -1533,21 +1533,6 @@
             "venue": "Stadium of Light"
         },
         {
-            "match_no": 401882778,
-            "league_id": "esp.1",
-            "league_name": "La Liga",
-            "league_rank": 2,
-            "team": "Sevilla vs Málaga",
-            "date": "2026-12-07",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-            "clock": "",
-            "venue": "Ramón Sánchez Pizjuán Stadium"
-        },
-        {
             "match_no": 401882849,
             "league_id": "esp.1",
             "league_name": "La Liga",
@@ -2281,36 +2266,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
             "clock": "",
             "venue": "Veltins Arena"
-        },
-        {
-            "match_no": 401875011,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Venezia vs Sassuolo",
-            "date": "2026-12-07",
-            "time": "17:30",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-            "clock": "",
-            "venue": "Stadio Pier Luigi Penzo"
-        },
-        {
-            "match_no": 401875107,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Fiorentina vs Cagliari",
-            "date": "2026-12-07",
-            "time": "19:45",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-            "clock": "",
-            "venue": "Stadio Artemio Franchi"
         },
         {
             "match_no": 401874775,
@@ -3348,21 +3303,6 @@
             "venue": "Reale Arena"
         },
         {
-            "match_no": 401900898,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Abha vs Al Kholood",
-            "date": "2026-12-07",
-            "time": "13:40",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-            "clock": "",
-            "venue": "Prince Sultan bin Abdulaziz Sports City Stadium"
-        },
-        {
             "match_no": 401900862,
             "league_id": "ksa.1",
             "league_name": "Saudi Pro League",
@@ -4098,21 +4038,6 @@
             "venue": "Philips Stadion"
         },
         {
-            "match_no": 401885384,
-            "league_id": "por.1",
-            "league_name": "Liga Portugal",
-            "league_rank": 12,
-            "team": "Alverca vs Moreirense",
-            "date": "2026-12-07",
-            "time": "20:15",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-            "clock": "",
-            "venue": "Complexo Desportivo FC Alverca"
-        },
-        {
             "match_no": 401885375,
             "league_id": "por.1",
             "league_name": "Liga Portugal",
@@ -4548,21 +4473,6 @@
             "venue": "Estádio António Coimbra da Mota"
         },
         {
-            "match_no": 401888235,
-            "league_id": "tur.1",
-            "league_name": "Turkish Süper Lig",
-            "league_rank": 13,
-            "team": "Kasimpasa vs Goztepe",
-            "date": "2026-12-07",
-            "time": "17:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-            "clock": "",
-            "venue": "Recep Tayyip Erdogan Stadium"
-        },
-        {
             "match_no": 401888364,
             "league_id": "tur.1",
             "league_name": "Turkish Süper Lig",
@@ -4833,21 +4743,6 @@
             "venue": "Papara Park"
         },
         {
-            "match_no": 401937487,
-            "league_id": "arg.1",
-            "league_name": "Argentine Primera",
-            "league_rank": 15,
-            "team": "Rosario Central vs Boca Juniors",
-            "date": "2026-12-07",
-            "time": "01:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
-            "clock": "",
-            "venue": "Gigante de Arroyito"
-        },
-        {
             "match_no": 401938808,
             "league_id": "arg.1",
             "league_name": "Argentine Primera",
@@ -4861,96 +4756,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
             "clock": "",
             "venue": "Estadio Único Diego Armando Maradona"
-        },
-        {
-            "match_no": 401912580,
-            "league_id": "afc.champions",
-            "league_name": "AFC Champions League",
-            "league_rank": 16,
-            "team": "Pakhtakor vs Tractor",
-            "date": "2026-12-07",
-            "time": "13:45",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "",
-            "teamB_logo": "",
-            "clock": "",
-            "venue": "Pakhtakor Markaziy Stadium"
-        },
-        {
-            "match_no": 401912589,
-            "league_id": "afc.champions",
-            "league_name": "AFC Champions League",
-            "league_rank": 16,
-            "team": "Al Qadsiah vs Al-Shamal",
-            "date": "2026-12-07",
-            "time": "16:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-            "teamB_logo": "",
-            "clock": "",
-            "venue": "Prince Mohammed Bin Fahd Stadium"
-        },
-        {
-            "match_no": 401912579,
-            "league_id": "afc.champions",
-            "league_name": "AFC Champions League",
-            "league_rank": 16,
-            "team": "Al Wasl vs Al Ittihad",
-            "date": "2026-12-07",
-            "time": "16:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8365.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-            "clock": "",
-            "venue": "Zabeel Stadium"
-        },
-        {
-            "match_no": 401912578,
-            "league_id": "afc.champions",
-            "league_name": "AFC Champions League",
-            "league_rank": 16,
-            "team": "Al Hilal vs Al Ain",
-            "date": "2026-12-07",
-            "time": "18:15",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7128.png",
-            "clock": "",
-            "venue": "Kingdom Arena"
-        },
-        {
-            "match_no": 401912568,
-            "league_id": "afc.champions",
-            "league_name": "AFC Champions League",
-            "league_rank": 16,
-            "team": "Al Sadd vs Al-Quwa Al-Jawiya",
-            "date": "2026-12-07",
-            "time": "18:15",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7135.png",
-            "teamB_logo": "",
-            "clock": "",
-            "venue": "Jassim Bin Hamad Stadium"
-        },
-        {
-            "match_no": 401912590,
-            "league_id": "afc.champions",
-            "league_name": "AFC Champions League",
-            "league_rank": 16,
-            "team": "Esteghlal FC vs Neftchi Fergana",
-            "date": "2026-12-07",
-            "time": "18:15",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "",
-            "teamB_logo": "",
-            "clock": "",
-            "venue": "Basra International Stadium"
         },
         {
             "match_no": 401912567,
@@ -5058,19 +4863,19 @@
             "venue": "TBD"
         },
         {
-            "match_no": 401931987,
+            "match_no": 401938871,
             "league_id": "mex.1",
             "league_name": "Liga MX",
             "league_rank": 21,
-            "team": "Guadalajara vs Monterrey",
-            "date": "2026-12-07",
-            "time": "02:07",
+            "team": "Cruz Azul vs Guadalajara",
+            "date": "2026-12-11",
+            "time": "02:00",
             "status": "pre",
             "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/220.png",
+            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
+            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
             "clock": "",
-            "venue": "Estadio Akron"
+            "venue": "Estadio Banorte"
         },
         {
             "match_no": 401938872,
@@ -5086,21 +4891,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
             "clock": "",
             "venue": "Estadio Akron"
-        },
-        {
-            "match_no": 401938871,
-            "league_id": "mex.1",
-            "league_name": "Liga MX",
-            "league_rank": 21,
-            "team": "Cruz Azul vs Guadalajara",
-            "date": "2026-12-24",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-            "clock": "",
-            "venue": "Estadio Banorte"
         },
         {
             "match_no": 401880111,
