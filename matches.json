@@ -438,6 +438,21 @@
     },
     "matches": [
         {
+            "match_no": 401915486,
+            "league_id": "uefa.europa",
+            "league_name": "UEFA Europa League",
+            "league_rank": 6,
+            "team": "Lech Poznan vs Ferencvaros",
+            "date": "2026-12-10",
+            "time": "20:00",
+            "status": "in",
+            "score": "1 - 0",
+            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+            "clock": "10'",
+            "venue": "Municipal Stadium-Poznan"
+        },
+        {
             "match_no": 401915283,
             "league_id": "uefa.champions",
             "league_name": "UEFA Champions League",
@@ -2905,11 +2920,11 @@
             "team": "Anderlecht vs TSG Hoffenheim",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Lotto Park"
         },
         {
@@ -2920,11 +2935,11 @@
             "team": "Ararat-Armenia vs NEC Nijmegen",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 3",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Vazgen Sargsyan Republican Stadium"
         },
         {
@@ -2935,11 +2950,11 @@
             "team": "AZ Alkmaar vs SK Sturm Graz",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "AFAS Stadion"
         },
         {
@@ -2950,11 +2965,11 @@
             "team": "Hapoel Be'er vs Juventus",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 5",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Giulesti Stadium"
         },
         {
@@ -2965,11 +2980,11 @@
             "team": "Jagiellonia Bialystok vs Crystal Palace",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Stadion Miejski Bialystok"
         },
         {
@@ -2980,11 +2995,11 @@
             "team": "Marseille vs Celta Vigo",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Stade Vélodrome"
         },
         {
@@ -2995,11 +3010,11 @@
             "team": "NK Celje vs Olympiacos",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Stadion Z'dezele"
         },
         {
@@ -3010,11 +3025,11 @@
             "team": "Omonia Nicosia vs Celtic",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 3",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "GSP Stadium"
         },
         {
@@ -3025,11 +3040,11 @@
             "team": "Stade Rennais vs Dinamo Zagreb",
             "date": "2026-12-10",
             "time": "17:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Roazhon Park"
         },
         {
@@ -3091,21 +3106,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
             "clock": "",
             "venue": "Estádio da Luz"
-        },
-        {
-            "match_no": 401915486,
-            "league_id": "uefa.europa",
-            "league_name": "UEFA Europa League",
-            "league_rank": 6,
-            "team": "Lech Poznan vs Ferencvaros",
-            "date": "2026-12-10",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
-            "clock": "",
-            "venue": "Municipal Stadium-Poznan"
         },
         {
             "match_no": 401915510,
@@ -3175,11 +3175,11 @@
             "team": "Abha vs Al Riyadh",
             "date": "2026-12-10",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Prince Sultan bin Abdulaziz Sports City Stadium"
         },
         {
@@ -3190,11 +3190,11 @@
             "team": "Al Faisaly vs Al Khaleej",
             "date": "2026-12-10",
             "time": "14:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Al Majma'a Sport City Stadium"
         },
         {
@@ -3205,11 +3205,11 @@
             "team": "Al Diriyah vs Al Fayha",
             "date": "2026-12-10",
             "time": "17:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Al-Awwal Park"
         },
         {
