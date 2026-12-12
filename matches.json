@@ -438,6 +438,21 @@
     },
     "matches": [
         {
+            "match_no": 401885371,
+            "league_id": "por.1",
+            "league_name": "Liga Portugal",
+            "league_rank": 12,
+            "team": "Maritimo vs Rio Ave",
+            "date": "2026-12-12",
+            "time": "18:00",
+            "status": "in",
+            "score": "0 - 1",
+            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+            "clock": "HT",
+            "venue": "Estádio do Marítimo"
+        },
+        {
             "match_no": 401879206,
             "league_id": "eng.1",
             "league_name": "Premier League",
@@ -445,11 +460,11 @@
             "team": "Fulham vs Brentford",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Craven Cottage"
         },
         {
@@ -460,11 +475,11 @@
             "team": "Ipswich Town vs Newcastle United",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 3",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Portman Road"
         },
         {
@@ -475,11 +490,11 @@
             "team": "Liverpool vs Leeds United",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Anfield"
         },
         {
@@ -1285,11 +1300,11 @@
             "team": "Levante vs Alavés",
             "date": "2026-12-12",
             "time": "13:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 3",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Estadi Ciutat de València"
         },
         {
@@ -1300,11 +1315,11 @@
             "team": "Villarreal vs Rayo Vallecano",
             "date": "2026-12-12",
             "time": "15:15",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Estadio de la Cerámica"
         },
         {
@@ -1735,11 +1750,11 @@
             "team": "Borussia Dortmund vs FC Augsburg",
             "date": "2026-12-12",
             "time": "14:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "4 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Signal Iduna Park"
         },
         {
@@ -1750,11 +1765,11 @@
             "team": "FC Cologne vs RB Leipzig",
             "date": "2026-12-12",
             "time": "14:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "4 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "RheinEnergieStadion"
         },
         {
@@ -1765,11 +1780,11 @@
             "team": "SC Paderborn 07 vs SV Elversberg",
             "date": "2026-12-12",
             "time": "14:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Home Deluxe Arena"
         },
         {
@@ -1780,11 +1795,11 @@
             "team": "VfB Stuttgart vs 1. FC Union Berlin",
             "date": "2026-12-12",
             "time": "14:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "MHPArena"
         },
         {
@@ -2005,11 +2020,11 @@
             "team": "Cagliari vs Venezia",
             "date": "2026-12-12",
             "time": "14:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Unipol Domus"
         },
         {
@@ -2500,11 +2515,11 @@
             "team": "Paris Saint-Germain vs Paris FC",
             "date": "2026-12-12",
             "time": "16:15",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Parc des Princes"
         },
         {
@@ -2800,11 +2815,11 @@
             "team": "Neom SC vs Al Taawoun",
             "date": "2026-12-12",
             "time": "12:40",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "King Khalid Sport City Stadium"
         },
         {
@@ -2815,11 +2830,11 @@
             "team": "Al Ettifaq vs Al Hazem",
             "date": "2026-12-12",
             "time": "14:25",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Prince Mohammed Bin Fahd Stadium"
         },
         {
@@ -2830,11 +2845,11 @@
             "team": "Al Nassr vs Al Shabab",
             "date": "2026-12-12",
             "time": "16:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Al-Awwal Park"
         },
         {
@@ -3190,11 +3205,11 @@
             "team": "FC Utrecht vs Fortuna Sittard",
             "date": "2026-12-12",
             "time": "15:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Stadion Galgenwaard"
         },
         {
@@ -3460,27 +3475,12 @@
             "team": "Estoril vs Santa Clara",
             "date": "2026-12-12",
             "time": "15:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Estádio António Coimbra da Mota"
-        },
-        {
-            "match_no": 401885371,
-            "league_id": "por.1",
-            "league_name": "Liga Portugal",
-            "league_rank": 12,
-            "team": "Maritimo vs Rio Ave",
-            "date": "2026-12-12",
-            "time": "18:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-            "clock": "",
-            "venue": "Estádio do Marítimo"
         },
         {
             "match_no": 401885372,
@@ -3895,11 +3895,11 @@
             "team": "Erzurum BB vs Kasimpasa",
             "date": "2026-12-12",
             "time": "10:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Erzurum Kazim Karabekir"
         },
         {
@@ -3910,11 +3910,11 @@
             "team": "Alanyaspor vs Samsunspor",
             "date": "2026-12-12",
             "time": "13:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Kirbiyik Holding Stadyumu"
         },
         {
@@ -3925,11 +3925,11 @@
             "team": "Eyupspor vs Galatasaray",
             "date": "2026-12-12",
             "time": "16:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Recep Tayyip Erdogan Stadium"
         },
         {
@@ -4270,11 +4270,11 @@
             "team": "Preston North End vs Middlesbrough",
             "date": "2026-12-12",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 3",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Deepdale"
         },
         {
@@ -4285,11 +4285,11 @@
             "team": "Queens Park Rangers vs Watford",
             "date": "2026-12-12",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "MATRADE Loftus Road"
         },
         {
@@ -4300,11 +4300,11 @@
             "team": "Stoke City vs West Bromwich Albion",
             "date": "2026-12-12",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "bet365 Stadium"
         },
         {
@@ -4315,11 +4315,11 @@
             "team": "Blackburn Rovers vs Derby County",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Ewood Park"
         },
         {
@@ -4330,11 +4330,11 @@
             "team": "Cardiff City vs Southampton",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "4 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Cardiff City Stadium"
         },
         {
@@ -4345,11 +4345,11 @@
             "team": "Charlton Athletic vs Swansea City",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "The Valley"
         },
         {
@@ -4360,11 +4360,11 @@
             "team": "Portsmouth vs Birmingham City",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Fratton Park"
         },
         {
@@ -4375,11 +4375,11 @@
             "team": "Sheffield United vs Burnley",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Bramall Lane"
         },
         {
@@ -4390,11 +4390,11 @@
             "team": "West Ham United vs Bristol City",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "London Stadium"
         },
         {
@@ -4405,11 +4405,11 @@
             "team": "Wolverhampton Wanderers vs Millwall",
             "date": "2026-12-12",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Molineux Stadium"
         },
         {
