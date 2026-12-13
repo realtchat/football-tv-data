@@ -1278,21 +1278,6 @@
             "venue": "Stadium of Light"
         },
         {
-            "match_no": 401882773,
-            "league_id": "esp.1",
-            "league_name": "La Liga",
-            "league_rank": 2,
-            "team": "Elche vs Sevilla",
-            "date": "2026-12-11",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-            "clock": "",
-            "venue": "Estadio Martínez Valero"
-        },
-        {
             "match_no": 401882771,
             "league_id": "esp.1",
             "league_name": "La Liga",
@@ -1728,21 +1713,6 @@
             "venue": "Estadio La Cartuja"
         },
         {
-            "match_no": 401884704,
-            "league_id": "ger.1",
-            "league_name": "Bundesliga",
-            "league_rank": 3,
-            "team": "Hamburg SV vs Schalke 04",
-            "date": "2026-12-11",
-            "time": "19:30",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-            "clock": "",
-            "venue": "Volksparkstadion"
-        },
-        {
             "match_no": 401884709,
             "league_id": "ger.1",
             "league_name": "Bundesliga",
@@ -1996,21 +1966,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
             "clock": "",
             "venue": "Veltins Arena"
-        },
-        {
-            "match_no": 401874775,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Udinese vs Frosinone",
-            "date": "2026-12-11",
-            "time": "19:45",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-            "clock": "",
-            "venue": "Stadio Friuli"
         },
         {
             "match_no": 401874820,
@@ -2493,21 +2448,6 @@
             "venue": "San Siro"
         },
         {
-            "match_no": 401876375,
-            "league_id": "fra.1",
-            "league_name": "Ligue 1",
-            "league_rank": 5,
-            "team": "AJ Auxerre vs Toulouse",
-            "date": "2026-12-11",
-            "time": "19:45",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
-            "clock": "",
-            "venue": "Stade de l'Abbé-Deschamps"
-        },
-        {
             "match_no": 401876370,
             "league_id": "fra.1",
             "league_name": "Ligue 1",
@@ -2761,51 +2701,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
             "clock": "",
             "venue": "Stade Bollaert-Delelis"
-        },
-        {
-            "match_no": 401900857,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Qadsiah vs Al Fateh",
-            "date": "2026-12-11",
-            "time": "11:40",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
-            "clock": "",
-            "venue": "Aramco Stadium"
-        },
-        {
-            "match_no": 401900859,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Kholood vs Al Hilal",
-            "date": "2026-12-11",
-            "time": "14:50",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-            "clock": "",
-            "venue": "Al-Hazm Club Stadium"
-        },
-        {
-            "match_no": 401900860,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Ittihad vs Al Ahli",
-            "date": "2026-12-11",
-            "time": "17:30",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-            "clock": "",
-            "venue": "King Abdullah Sports City"
         },
         {
             "match_no": 401900855,
@@ -3453,21 +3348,6 @@
             "venue": "Philips Stadion"
         },
         {
-            "match_no": 401885375,
-            "league_id": "por.1",
-            "league_name": "Liga Portugal",
-            "league_rank": 12,
-            "team": "Académico de Viseu vs Arouca",
-            "date": "2026-12-11",
-            "time": "20:15",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-            "clock": "",
-            "venue": "Estádio do Fontelo"
-        },
-        {
             "match_no": 401885373,
             "league_id": "por.1",
             "league_name": "Liga Portugal",
@@ -3873,21 +3753,6 @@
             "venue": "Estádio António Coimbra da Mota"
         },
         {
-            "match_no": 401888364,
-            "league_id": "tur.1",
-            "league_name": "Turkish Süper Lig",
-            "league_rank": 13,
-            "team": "Çorum FK vs Amed SFK",
-            "date": "2026-12-11",
-            "time": "17:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-            "clock": "",
-            "venue": "Çorum Sehir Stadyumu"
-        },
-        {
             "match_no": 401888221,
             "league_id": "tur.1",
             "league_name": "Turkish Süper Lig",
@@ -4218,21 +4083,6 @@
             "venue": "TBD"
         },
         {
-            "match_no": 401938871,
-            "league_id": "mex.1",
-            "league_name": "Liga MX",
-            "league_rank": 21,
-            "team": "Cruz Azul vs Guadalajara",
-            "date": "2026-12-11",
-            "time": "02:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-            "clock": "",
-            "venue": "Estadio Banorte"
-        },
-        {
             "match_no": 401938872,
             "league_id": "mex.1",
             "league_name": "Liga MX",
@@ -4246,21 +4096,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
             "clock": "",
             "venue": "Estadio Akron"
-        },
-        {
-            "match_no": 401880099,
-            "league_id": "eng.2",
-            "league_name": "Championship",
-            "league_rank": 22,
-            "team": "Bolton Wanderers vs Wrexham",
-            "date": "2026-12-11",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-            "clock": "",
-            "venue": "Toughsheet Community Stadium"
         },
         {
             "match_no": 401880094,
