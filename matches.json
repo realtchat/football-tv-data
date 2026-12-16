@@ -438,21 +438,6 @@
     },
     "matches": [
         {
-            "match_no": 401879205,
-            "league_id": "eng.1",
-            "league_name": "Premier League",
-            "league_rank": 1,
-            "team": "Hull City vs Tottenham Hotspur",
-            "date": "2026-12-14",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-            "clock": "",
-            "venue": "The MKM Stadium"
-        },
-        {
             "match_no": 401879203,
             "league_id": "eng.1",
             "league_name": "Premier League",
@@ -1128,21 +1113,6 @@
             "venue": "Stadium of Light"
         },
         {
-            "match_no": 401882772,
-            "league_id": "esp.1",
-            "league_name": "La Liga",
-            "league_rank": 2,
-            "team": "Espanyol vs Celta Vigo",
-            "date": "2026-12-14",
-            "time": "20:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-            "clock": "",
-            "venue": "RCDE Stadium"
-        },
-        {
             "match_no": 401882758,
             "league_id": "esp.1",
             "league_name": "La Liga",
@@ -1576,36 +1546,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
             "clock": "",
             "venue": "Veltins Arena"
-        },
-        {
-            "match_no": 401875032,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Atalanta vs Genoa",
-            "date": "2026-12-14",
-            "time": "17:30",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-            "clock": "",
-            "venue": "New Balance Arena"
-        },
-        {
-            "match_no": 401874783,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Juventus vs Monza",
-            "date": "2026-12-14",
-            "time": "19:45",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-            "clock": "",
-            "venue": "Allianz Stadium"
         },
         {
             "match_no": 401875016,
@@ -2184,7 +2124,7 @@
             "league_rank": 7,
             "team": "Al Hilal vs Abha",
             "date": "2026-12-17",
-            "time": "17:30",
+            "time": "16:00",
             "status": "pre",
             "score": "VS",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
@@ -2538,21 +2478,6 @@
             "venue": "Philips Stadion"
         },
         {
-            "match_no": 401885368,
-            "league_id": "por.1",
-            "league_name": "Liga Portugal",
-            "league_rank": 12,
-            "team": "Benfica vs Braga",
-            "date": "2026-12-14",
-            "time": "20:15",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-            "clock": "",
-            "venue": "Estádio da Luz"
-        },
-        {
             "match_no": 401885366,
             "league_id": "por.1",
             "league_name": "Liga Portugal",
@@ -2853,21 +2778,6 @@
             "venue": "Estádio António Coimbra da Mota"
         },
         {
-            "match_no": 401888228,
-            "league_id": "tur.1",
-            "league_name": "Turkish Süper Lig",
-            "league_rank": 13,
-            "team": "Gaziantep FK vs Besiktas",
-            "date": "2026-12-14",
-            "time": "17:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
-            "clock": "",
-            "venue": "Gaziantep Stadium"
-        },
-        {
             "match_no": 401888363,
             "league_id": "tur.1",
             "league_name": "Turkish Süper Lig",
@@ -3046,21 +2956,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
             "clock": "",
             "venue": "TBD"
-        },
-        {
-            "match_no": 401938872,
-            "league_id": "mex.1",
-            "league_name": "Liga MX",
-            "league_rank": 21,
-            "team": "Guadalajara vs Cruz Azul",
-            "date": "2026-12-14",
-            "time": "02:07",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/219.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/218.png",
-            "clock": "",
-            "venue": "Estadio Akron"
         },
         {
             "match_no": 401880078,
