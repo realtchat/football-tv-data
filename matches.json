@@ -2778,36 +2778,6 @@
             "venue": "Stade Bollaert-Delelis"
         },
         {
-            "match_no": 401900851,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Hazem vs Al Qadsiah",
-            "date": "2026-12-15",
-            "time": "14:50",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png",
-            "clock": "",
-            "venue": "Al-Hazm Club Stadium"
-        },
-        {
-            "match_no": 401900854,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Ahli vs Al Ettifaq",
-            "date": "2026-12-15",
-            "time": "17:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8363.png",
-            "clock": "",
-            "venue": "Prince Abdullah Al-Faisal Stadium"
-        },
-        {
             "match_no": 401900853,
             "league_id": "ksa.1",
             "league_name": "Saudi Pro League",
