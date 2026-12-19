@@ -445,11 +445,11 @@
             "team": "Brentford vs Newcastle United",
             "date": "2026-12-19",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Gtech Community Stadium"
         },
         {
@@ -4495,11 +4495,11 @@
             "team": "Konyaspor vs Eyupspor",
             "date": "2026-12-19",
             "time": "10:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Medas Konya Büyüksehir Stadyumu"
         },
         {
@@ -4975,11 +4975,11 @@
             "team": "Birmingham City vs West Ham United",
             "date": "2026-12-19",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "St. Andrew's Stadium"
         },
         {
@@ -4990,11 +4990,11 @@
             "team": "Bristol City vs Cardiff City",
             "date": "2026-12-19",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Ashton Gate"
         },
         {
@@ -5005,11 +5005,11 @@
             "team": "Millwall vs Charlton Athletic",
             "date": "2026-12-19",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "The Den"
         },
         {
@@ -5020,11 +5020,11 @@
             "team": "Swansea City vs Preston North End",
             "date": "2026-12-19",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Swansea.com Stadium"
         },
         {
@@ -5035,11 +5035,11 @@
             "team": "Watford vs Bolton Wanderers",
             "date": "2026-12-19",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Vicarage Road"
         },
         {
