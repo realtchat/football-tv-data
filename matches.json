@@ -3153,36 +3153,6 @@
             "venue": "Stade de la Meinau"
         },
         {
-            "match_no": 401900848,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Riyadh vs Al Ittihad",
-            "date": "2026-12-17",
-            "time": "14:45",
-            "status": "ft",
-            "score": "0 - 2",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
-            "clock": "FT",
-            "venue": "Prince Faisal bin Fahd Stadium"
-        },
-        {
-            "match_no": 401900850,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Hilal vs Abha",
-            "date": "2026-12-17",
-            "time": "16:00",
-            "status": "ft",
-            "score": "1 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
-            "clock": "FT",
-            "venue": "Kingdom Arena"
-        },
-        {
             "match_no": 401900849,
             "league_id": "ksa.1",
             "league_name": "Saudi Pro League",
