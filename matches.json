@@ -438,19 +438,19 @@
     },
     "matches": [
         {
-            "match_no": 401882764,
-            "league_id": "esp.1",
-            "league_name": "La Liga",
-            "league_rank": 2,
-            "team": "Celta Vigo vs Atlético Madrid",
+            "match_no": 401875505,
+            "league_id": "ned.1",
+            "league_name": "Eredivisie",
+            "league_rank": 11,
+            "team": "PSV Eindhoven vs PEC Zwolle",
             "date": "2026-12-20",
-            "time": "15:15",
+            "time": "19:00",
             "status": "in",
-            "score": "0 - 1",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+            "score": "0 - 0",
+            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
             "clock": "HT",
-            "venue": "Balaidos"
+            "venue": "Philips Stadion"
         },
         {
             "match_no": 401879203,
@@ -580,11 +580,11 @@
             "team": "Arsenal vs Manchester United",
             "date": "2026-12-20",
             "time": "16:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Emirates Stadium"
         },
         {
@@ -1428,6 +1428,21 @@
             "venue": "Estadio de Vallecas"
         },
         {
+            "match_no": 401882764,
+            "league_id": "esp.1",
+            "league_name": "La Liga",
+            "league_rank": 2,
+            "team": "Celta Vigo vs Atlético Madrid",
+            "date": "2026-12-20",
+            "time": "15:15",
+            "status": "ft",
+            "score": "0 - 2",
+            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+            "clock": "FT",
+            "venue": "Balaidos"
+        },
+        {
             "match_no": 401882766,
             "league_id": "esp.1",
             "league_name": "La Liga",
@@ -1435,11 +1450,11 @@
             "team": "Alavés vs Elche",
             "date": "2026-12-20",
             "time": "17:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Mendizorrotza"
         },
         {
@@ -1450,11 +1465,11 @@
             "team": "Getafe vs Levante",
             "date": "2026-12-20",
             "time": "17:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Estadio Coliseum"
         },
         {
@@ -2020,11 +2035,11 @@
             "team": "SC Freiburg vs VfB Stuttgart",
             "date": "2026-12-20",
             "time": "14:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Europa-Park Stadion"
         },
         {
@@ -2035,11 +2050,11 @@
             "team": "1. FC Union Berlin vs TSG Hoffenheim",
             "date": "2026-12-20",
             "time": "16:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 5",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Stadion An der Alten Försterei"
         },
         {
@@ -2560,11 +2575,11 @@
             "team": "Genoa vs Udinese",
             "date": "2026-12-20",
             "time": "17:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Stadio Luigi Ferraris"
         },
         {
@@ -4000,27 +4015,12 @@
             "team": "Go Ahead Eagles vs Ajax Amsterdam",
             "date": "2026-12-20",
             "time": "15:45",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "De Adelaarshorst"
-        },
-        {
-            "match_no": 401875505,
-            "league_id": "ned.1",
-            "league_name": "Eredivisie",
-            "league_rank": 11,
-            "team": "PSV Eindhoven vs PEC Zwolle",
-            "date": "2026-12-20",
-            "time": "19:00",
-            "status": "pre",
-            "score": "VS",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-            "clock": "",
-            "venue": "Philips Stadion"
         },
         {
             "match_no": 401875502,
@@ -4330,11 +4330,11 @@
             "team": "C.D. Nacional vs Moreirense",
             "date": "2026-12-20",
             "time": "15:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Estádio da Madeira"
         },
         {
@@ -4345,11 +4345,11 @@
             "team": "Estrela vs Maritimo",
             "date": "2026-12-20",
             "time": "18:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Estádio José Gomes"
         },
         {
@@ -4930,11 +4930,11 @@
             "team": "Besiktas vs Caykur Rizespor",
             "date": "2026-12-20",
             "time": "16:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "3 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Vodafone Park"
         },
         {
