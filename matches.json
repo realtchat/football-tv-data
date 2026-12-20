@@ -1743,21 +1743,6 @@
             "venue": "Ramón Sánchez Pizjuán Stadium"
         },
         {
-            "match_no": 401884700,
-            "league_id": "ger.1",
-            "league_name": "Bundesliga",
-            "league_rank": 3,
-            "team": "Bayern Munich vs Werder Bremen",
-            "date": "2026-12-18",
-            "time": "19:30",
-            "status": "ft",
-            "score": "2 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
-            "clock": "FT",
-            "venue": "Allianz Arena"
-        },
-        {
             "match_no": 401884698,
             "league_id": "ger.1",
             "league_name": "Bundesliga",
@@ -2251,36 +2236,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
             "clock": "",
             "venue": "Deutsche Bank Park"
-        },
-        {
-            "match_no": 401875016,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Frosinone vs Lazio",
-            "date": "2026-12-18",
-            "time": "17:30",
-            "status": "ft",
-            "score": "2 - 6",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-            "clock": "FT",
-            "venue": "Stadio Benito Stirpe"
-        },
-        {
-            "match_no": 401874996,
-            "league_id": "ita.1",
-            "league_name": "Serie A",
-            "league_rank": 4,
-            "team": "Lecce vs Internazionale",
-            "date": "2026-12-18",
-            "time": "19:45",
-            "status": "ft",
-            "score": "1 - 5",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
-            "clock": "FT",
-            "venue": "Via Del Mare"
         },
         {
             "match_no": 401874973,
@@ -3153,36 +3108,6 @@
             "venue": "Stade de la Meinau"
         },
         {
-            "match_no": 401900849,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Khaleej vs Al Diriyah",
-            "date": "2026-12-18",
-            "time": "13:00",
-            "status": "ft",
-            "score": "1 - 5",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131746.png",
-            "clock": "FT",
-            "venue": "Prince Mohammed Bin Fahd Stadium"
-        },
-        {
-            "match_no": 401900846,
-            "league_id": "ksa.1",
-            "league_name": "Saudi Pro League",
-            "league_rank": 7,
-            "team": "Al Taawoun vs Al Faisaly",
-            "date": "2026-12-18",
-            "time": "14:45",
-            "status": "ft",
-            "score": "2 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/18459.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21446.png",
-            "clock": "FT",
-            "venue": "Al Taawon Club Stadium"
-        },
-        {
             "match_no": 401900900,
             "league_id": "ksa.1",
             "league_name": "Saudi Pro League",
@@ -3631,21 +3556,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
             "clock": "",
             "venue": "BC Place"
-        },
-        {
-            "match_no": 401875503,
-            "league_id": "ned.1",
-            "league_name": "Eredivisie",
-            "league_rank": 11,
-            "team": "Telstar vs Willem II",
-            "date": "2026-12-18",
-            "time": "19:00",
-            "status": "ft",
-            "score": "2 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-            "clock": "FT",
-            "venue": "711 Stadion"
         },
         {
             "match_no": 401875511,
@@ -4458,36 +4368,6 @@
             "venue": "Estádio José Alvalade"
         },
         {
-            "match_no": 401888363,
-            "league_id": "tur.1",
-            "league_name": "Turkish Süper Lig",
-            "league_rank": 13,
-            "team": "Amed SFK vs Goztepe",
-            "date": "2026-12-18",
-            "time": "17:00",
-            "status": "ft",
-            "score": "3 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
-            "clock": "FT",
-            "venue": "Diyarbakir Stadyumu"
-        },
-        {
-            "match_no": 401888219,
-            "league_id": "tur.1",
-            "league_name": "Turkish Süper Lig",
-            "league_rank": 13,
-            "team": "Kasimpasa vs Fenerbahce",
-            "date": "2026-12-18",
-            "time": "17:00",
-            "status": "ft",
-            "score": "0 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-            "clock": "FT",
-            "venue": "Recep Tayyip Erdogan Stadium"
-        },
-        {
             "match_no": 401888217,
             "league_id": "tur.1",
             "league_name": "Turkish Süper Lig",
@@ -4951,21 +4831,6 @@
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/234.png",
             "clock": "",
             "venue": "Estadio Banorte"
-        },
-        {
-            "match_no": 401880078,
-            "league_id": "eng.2",
-            "league_name": "Championship",
-            "league_rank": 22,
-            "team": "West Bromwich Albion vs Sheffield United",
-            "date": "2026-12-18",
-            "time": "20:00",
-            "status": "ft",
-            "score": "2 - 0",
-            "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-            "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
-            "clock": "FT",
-            "venue": "The Hawthorns"
         },
         {
             "match_no": 401880088,
