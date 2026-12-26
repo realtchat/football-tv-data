@@ -715,11 +715,11 @@
             "team": "Aston Villa vs Leeds United",
             "date": "2026-12-26",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Villa Park"
         },
         {
@@ -730,11 +730,11 @@
             "team": "Everton vs Sunderland",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Hill Dickinson Stadium"
         },
         {
@@ -745,11 +745,11 @@
             "team": "Fulham vs Brighton & Hove Albion",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Craven Cottage"
         },
         {
@@ -760,11 +760,11 @@
             "team": "Ipswich Town vs Brentford",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Portman Road"
         },
         {
@@ -775,11 +775,11 @@
             "team": "Tottenham Hotspur vs AFC Bournemouth",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Tottenham Hotspur Stadium"
         },
         {
@@ -5695,11 +5695,11 @@
             "team": "Bolton Wanderers vs Burnley",
             "date": "2026-12-26",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/358.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Toughsheet Community Stadium"
         },
         {
@@ -5710,11 +5710,11 @@
             "team": "Sheffield United vs Middlesbrough",
             "date": "2026-12-26",
             "time": "12:30",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/369.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Bramall Lane"
         },
         {
@@ -5740,11 +5740,11 @@
             "team": "Cardiff City vs Millwall",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Cardiff City Stadium"
         },
         {
@@ -5770,11 +5770,11 @@
             "team": "Lincoln City vs West Bromwich Albion",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "0 - 0",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "LNER Stadium"
         },
         {
@@ -5785,11 +5785,11 @@
             "team": "Portsmouth vs Watford",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "4 - 4",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Fratton Park"
         },
         {
@@ -5800,11 +5800,11 @@
             "team": "Preston North End vs Derby County",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Deepdale"
         },
         {
@@ -5815,11 +5815,11 @@
             "team": "Queens Park Rangers vs Bristol City",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "MATRADE Loftus Road"
         },
         {
@@ -5830,11 +5830,11 @@
             "team": "Stoke City vs Wrexham",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "bet365 Stadium"
         },
         {
@@ -5845,11 +5845,11 @@
             "team": "West Ham United vs Norwich City",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "1 - 1",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "London Stadium"
         },
         {
@@ -5860,11 +5860,11 @@
             "team": "Wolverhampton Wanderers vs Swansea City",
             "date": "2026-12-26",
             "time": "15:00",
-            "status": "pre",
-            "score": "VS",
+            "status": "ft",
+            "score": "2 - 2",
             "teamA_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
             "teamB_logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
-            "clock": "",
+            "clock": "FT",
             "venue": "Molineux Stadium"
         },
         {
